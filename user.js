@@ -230,13 +230,14 @@ user_pref("devtools.debugger.remote-enabled", true);
 user_pref("extensions.formautofill.addresses.enabled", false);
 user_pref("extensions.formautofill.addresses.enabled", true);
 user_pref("extensions.formautofill.creditCards.enabled", false);
+user_pref("full-screen-api.ignore-widgets", true);
 user_pref("privacy.trackingprotection.allow_list.convenience.enabled", true);
 user_pref("sidebar.position_start", false);
+user_pref("sidebar.revamp", false);
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 user_pref("ui.key.menuAccessKey", "");
 user_pref("ui.key.menuAccessKeyFocuses", false);
 user_pref("view_source.wrap_long_lines", true);
-user_pref("sidebar.revamp", false);
 
 /****************************************************************************
  * END: BETTERFOX                                                           *
